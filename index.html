@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina de Teste</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js"></script>
+</head>
+<body>
+    
+    <main>
+        <header id="cabecalho">
+             <nav id="menu">
+                <a href="https://www.nike.com.br/?utm_source=google&utm_medium=cpc&utm_campaign=Google_Search_NIKE-INST-ROAS&gad_source=1&gad_campaignid=17563577644&gbraid=0AAAAADob9lMttHBijUrxmaIB_6t7qehyO&gclid=EAIaIQobChMIjb-mn_6mkAMVCFRIAB0irgoXEAAYASAAEgJ4qfD_BwE&utm_referrer=https://www.google.com/" target="_blank">Produtos</a>
+                <a href="#">Recursos</a>
+                <a href="#">Inspiração</a>
+                <a href="#">Preços</a>
+                
+             </nav>  
+            
+             <div id="logo">
+                 <img src="assets/figura1.png" alt="">
+            </div>
+            <nav id="menu_direito">
+               <a href="#" class="link1"><img src="assets/figura4.png"></a>
+               <a href="#" class="link2">Conectar</a>
+               <a href="#" class="link3" onclick="abrir_modal()">Cadastrar-se Gratuitamente</a>
+            </nav>
+
+            
+        </header>
+
+        <section id="meio">
+            <section id="lado_esquerdo">
+                <h1 id="titulo_meio" class="texto">
+                    As Lojas do Mainlchimp já estão disponiveis
+                </h1>
+                <p>
+                    Impulsione as vendas, envolva os clientes, e anuncie seu negócio em um só lugar. Crie sua Loja Virtual Gratuitamente.
+                </p>
+
+                <a href="#" class="link4"> Saiba mais</a>
+            </section>
+
+            <section id="lado_direito">
+                <div id="big_mood">
+                    <div id="topo">
+                        <img src="assets/tres_pontinhos.png" alt="">
+                        <img src="assets/carrinho.png" alt="" class="direita">
+                    </div>
+
+                    <h3>Big Mood</h3>
+
+                    <div id="Figura">
+                        <img src="assets/figura2.png" alt="">
+                    </div>
+                </div>
+
+                <div id="cart">
+                    <p>Shopping Cart</p> 
+
+                    <div id="cart_fig">
+                        <img src="assets/figua3.png" alt="">
+
+                        <div id="checkout"> Continue o Checkout</div>
+
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <div id="janela_escura">
+
+            <div class="modal">
+                <div class="fechar" onclick="fechar_modal()">X</div>
+                <br>
+                <form>
+				<legend> <h2> Cadastre-se </h2> </legend>
+				<br />
+					<label>Digite seu nome: 
+					<input type="text" size="30" maxlength="30"  />
+					</label><br />
+					<label>Digite seu e-mail: 
+					<input type="mail" size="30" maxlength="30"  />
+					</label><br />
+					<label>Seu gênero: 
+					<select name="genero">
+						<option>masculino</option>
+						<option>feminino</option>
+						<option>outro</option>
+					</select>
+					</label><br />
+
+					<label>Digite sua senha:
+					<input type="password" size="8" />
+					</label>
+					<input type="submit" value="enviar" class="enviar" />
+				
+			</form>
+            </div>
+
+
+        </div>
+        
+    </main>
+    <footer id="rodape">
+        roda
+    </footer>
+        <script src="index.js"></script>
+</body>
+</html>
